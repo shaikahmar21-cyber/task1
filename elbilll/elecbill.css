@@ -1,0 +1,25 @@
+.container{
+    background-color: aqua;
+    text-align: center;
+    justify-content: center;
+    
+}
+table{
+    margin-left: 600px;;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    background-color: orange;
+}
+input,button{
+    width:500px;
+    background-color: beige;
+    
+}
+.hi{
+    background-color: blue;
+    width: 300px;
+    align-items: center;
+    justify-content: center;
+    margin-left: 600px;
+    margin-top: 100px;
+}

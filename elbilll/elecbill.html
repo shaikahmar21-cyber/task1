@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="./elecbill.css">
+</head>
+<body>
+    <div class="container">
+    <h1>2500030065-Shaik ahmar Jalal</h1>
+    <h1 style="text-align: center;">ELECTRICITY BILL CALCULATOR</h1>
+    <br><br><br><br>
+    <h3 class="hi">current traiff slabs</h3>
+    <table border="2 ">
+        <tr>
+            <th>consumption slabs</th>
+            <th>rate per unit</th>
+        </tr>
+        <tr>
+            <td>First 100 units (0 - 100) </td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>Next 100 units (101 - 200)</td>
+            <td>7</td>
+        </tr>
+        <tr>
+            <td>Above 200 units (201+) </td>
+            <td>10</td>
+        </tr>
+    </table>
+    <input id="unit" type="text" placeholder="enter the number of units consumed">
+    <br><br><br><br>
+    <button id="search" onclick="calcation()">calculate</button>
+    <p id="res"></p>
+    </div>
+    <script src="./elecbill.js"></script>
+</body>
+</html>
