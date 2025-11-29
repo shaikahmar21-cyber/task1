@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+    <link type="text/css" rel="stylesheet" href="../allfilescss/login.css"></link>
+</head>
+<body>
+<div class="header" style="background-color: rgb(4, 230, 255);">
+        <nav>
+            <ul>
+              <button><li ><a href="Homepage.html" >Homepage </a></li></button>
+              <button><li><a href="Jobseeker.html" >Jobseeker</a></li></button>
+               <button><li><a href="Employer.html" >Employer</a></li></button>
+               <button><li><a href="Admin.html" >Admin</a></li></button>
+                <button><li><a href="Contact.html">Contact</a></li></button>
+                <button class="login-btn"><li><a href="login.html">login</a></li></button>
+                <button><li><a href="joblist.html">Joblist</a></li></button>
+                <button><li><a href="videoguide1.html">videoGuide1</a></li></button>
+                <button><li><a href="videoguide2.html">videoguide2</a></li></button>
+                 <button><li><a href="mapguide.html">mapguide</a></li></button>
+            </ul>
+            </nav>
+            </div>
+    </div>
+    <div class="container">
+        <div class="leftpanel" id="leftpanel">
+            <img src="../images/Logo1[1].png" alt="kl job portal"></img>
+            <div class="color-picker">
+                <div class="color-btn" style="background-color:#0918e6;" onclick="jalal('#0918e6')"></div>
+                <div class="color-btn" style="background-color:#3cef11;" onclick="jalal('#3cef11')"></div>
+                <div class="color-btn" style="background: color #098f45;" onclick="jalal('#098f45')"></div>
+                <div class="color-btn" style="background-color:#032d65;" onclick="jalal('#032d65')"></div>
+            </div>
+
+        </div>
+        <div class="rightpanel">
+            <input type="text" placeholder="enter your username"></input>
+            <input type="password" placeholder="enter your password"></input>
+            <button id="login-btn">login</button>
+        </div>
+    </div>
+    <script>
+        function jalal(color)
+        {
+           document.getElementById("leftpanel").style.backgroundColor=color;
+           document.getElementById("login-btn").style.backgroundColor=color;
+        }
+    </script>
+</body>
+</html>

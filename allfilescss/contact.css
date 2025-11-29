@@ -1,0 +1,50 @@
+.leftpanel{
+    flex: 1;
+}
+
+.rightpanel{
+    flex: 1;
+}
+
+html,body{
+    width: 100%;height: 100%;margin:0;
+}
+
+.section{
+    height: calc(100% - 80px);
+    display: flex;
+    background:url(../images/download.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.footer{
+   text-align: center; 
+    height: 30px;
+}
+
+.header{
+    height: 50px;
+    display: flex;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+button{
+    cursor: pointer;
+    background-color: green;
+    color: red;
+    border-radius: 5px;
+}
+.login-btn{
+    position: absolute;
+    right: 20px;
+}

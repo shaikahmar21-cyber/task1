@@ -1,0 +1,19 @@
+iframe{
+    width: 724px;
+    height: 460px;
+    border-radius: 10px;
+    border: none;
+
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    border-radius: 0px;
+}
+.header{
+    height: 40px;
+}
+nav button{
+    margin-top: 10px;
+}

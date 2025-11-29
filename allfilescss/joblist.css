@@ -1,0 +1,57 @@
+body{
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background: pink;
+    color: black;
+
+}
+h2{
+    margin-top: 20px;
+    font-weight: 600;
+    color: black;
+
+}
+.grid{
+   display: grid;
+   grid-template-columns: repeat(auto-fill,minmax(260px,1fr));
+   gap: 10px;
+   padding: 20px;
+   
+}
+.card{
+    background: green;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 10px 10px violet;
+    transition: 0.2 ease;
+
+}
+.search-bar{
+    background-color: red;
+    border-radius: 12px;
+    width: 100%;
+    align-items: center;
+}
+.card:hover{
+    transform:translateY(25px);
+    box-shadow: 0 8px 16px blue;
+    background-color: red;
+}
+
+input{
+    width: 95%;
+    border-radius: 5px;
+    text-align: center;
+    
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    border-radius: 5px;
+
+}
+.header{
+    height: 50px;
+    display: flex;
+}
